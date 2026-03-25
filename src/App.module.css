@@ -1,0 +1,117 @@
+﻿.root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 var(--s-6) var(--s-16);
+}
+
+/* ── Header ── */
+.header {
+  text-align: center;
+  padding: var(--s-16) 0 var(--s-12);
+  width: 100%;
+  max-width: 540px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  color: var(--text-3);
+  text-transform: uppercase;
+  margin-bottom: var(--s-4);
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 200; /* Ultra thin font for elite fashion look */
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: var(--s-3);
+}
+
+.sub {
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+.counter {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  margin-top: var(--s-8);
+  padding: var(--s-2) var(--s-5);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  box-shadow: none; /* Removed heavy shadow, keep it flat and minimal */
+  backdrop-filter: blur(12px);
+}
+
+.playerTag {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--text-2);
+  margin-right: var(--s-4);
+  padding-right: var(--s-4);
+  border-right: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.userIcon {
+  opacity: 0.7;
+}
+
+.counterNum {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.counterSlash {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--text-3);
+  margin: 0 0.1rem;
+}
+
+.counterTotal {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--text-3);
+}
+
+.counterLabel {
+  font-size: 0.65rem;
+  color: var(--text-3);
+  margin-left: var(--s-3);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 400;
+}
+
+/* ── Grid ── */
+.grid {
+  width: 100%;
+  max-width: 540px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--s-4);
+}
+
+@media (max-width: 540px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
